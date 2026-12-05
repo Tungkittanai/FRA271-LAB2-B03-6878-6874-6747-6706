@@ -1,0 +1,7 @@
+*.asv
+*.slxc
+slprj/
+__pycache__/
+*.pyc
+~$*
+.DS_Store
