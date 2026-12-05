@@ -1,0 +1,159 @@
+﻿folder,type,new_name,time_HHMMSS,speed_ref_rpm,motorpilot_speed_rpm,time_per_div,f_elec_est_Hz,original_name
+1_Fwd_1542rpm,MotorPilot,Fwd1542_MotorPilot_01_1482rpm.png,174809,1542,1482,,,#U0e2a#U0e01#U0e23#U0e35#U0e19#U0e0a#U0e47#U0e2d#U0e15 2026-11-23 174809.png
+1_Fwd_1542rpm,MotorPilot,Fwd1542_MotorPilot_02_1530rpm.png,175837,1542,1530,,,#U0e2a#U0e01#U0e23#U0e35#U0e19#U0e0a#U0e47#U0e2d#U0e15 2026-11-23 175837.png
+1_Fwd_1542rpm,MotorPilot,Fwd1542_MotorPilot_03_1422rpm.png,180115,1542,1422,,,#U0e2a#U0e01#U0e23#U0e35#U0e19#U0e0a#U0e47#U0e2d#U0e15 2026-11-23 180115.png
+1_Fwd_1542rpm,MotorPilot,Fwd1542_MotorPilot_04_1494rpm.png,180922,1542,1494,,,#U0e2a#U0e01#U0e23#U0e35#U0e19#U0e0a#U0e47#U0e2d#U0e15 2026-11-23 180922.png
+1_Fwd_1542rpm,MotorPilot,Fwd1542_MotorPilot_05_1542rpm.png,181054,1542,1542,,,#U0e2a#U0e01#U0e23#U0e35#U0e19#U0e0a#U0e47#U0e2d#U0e15 2026-11-23 181054.png
+1_Fwd_1542rpm,MotorPilot,Fwd1542_MotorPilot_06_1512rpm.png,181131,1542,1512,,,#U0e2a#U0e01#U0e23#U0e35#U0e19#U0e0a#U0e47#U0e2d#U0e15 2026-11-23 181131.png
+1_Fwd_1542rpm,Scope_PWM,Fwd1542_PWM_01_5us.png,180217,1542,,5us,,Screenshot_20261123-180217.png
+1_Fwd_1542rpm,Scope_PWM,Fwd1542_PWM_02_50us.png,180302,1542,,50us,,Screenshot_20261123-180302.png
+1_Fwd_1542rpm,Scope_Waveform,Fwd1542_Waveform_01_1ms.png,174900,1542,,1ms,179.0,Screenshot_20261123-174900.png
+1_Fwd_1542rpm,Scope_Waveform,Fwd1542_Waveform_02_2ms.png,175857,1542,,2ms,174.4,Screenshot_20261123-175857.png
+1_Fwd_1542rpm,Scope_Waveform,Fwd1542_Waveform_03_1ms.png,175917,1542,,1ms,174.9,Screenshot_20261123-175917.png
+1_Fwd_1542rpm,Scope_Waveform,Fwd1542_Waveform_04_1ms.png,175936,1542,,1ms,174.5,Screenshot_20261123-175936.png
+1_Fwd_1542rpm,Scope_Waveform,Fwd1542_Waveform_05_2ms.png,180117,1542,,2ms,170.9,Screenshot_20261123-180117.png
+1_Fwd_1542rpm,Scope_Waveform,Fwd1542_Waveform_06_1ms.png,180133,1542,,1ms,171.9,Screenshot_20261123-180133.png
+1_Fwd_1542rpm,Scope_Waveform,Fwd1542_Waveform_07_1ms.png,180147,1542,,1ms,172.4,Screenshot_20261123-180147.png
+1_Fwd_1542rpm,Scope_Waveform,Fwd1542_Waveform_08_2ms.png,180939,1542,,2ms,175.1,Screenshot_20261123-180939.png
+1_Fwd_1542rpm,Scope_Waveform,Fwd1542_Waveform_09_1ms.png,180953,1542,,1ms,175.3,Screenshot_20261123-180953.png
+1_Fwd_1542rpm,Scope_Waveform,Fwd1542_Waveform_10_1ms.png,181021,1542,,1ms,175.2,Screenshot_20261123-181021.png
+1_Fwd_1542rpm,Scope_Waveform,Fwd1542_Waveform_11_1ms.png,181111,1542,,1ms,168.1,Screenshot_20261123-181111.png
+1_Fwd_1542rpm,Scope_Waveform,Fwd1542_Waveform_12_1ms.png,181138,1542,,1ms,178.0,Screenshot_20261123-181138.png
+1_Fwd_1542rpm,Scope_Waveform,Fwd1542_Waveform_13_2ms.png,181153,1542,,2ms,177.6,Screenshot_20261123-181153.png
+1_Fwd_1542rpm,Scope_Zoom,Fwd1542_Zoom_01_200us.png,181004,1542,,200us,,Screenshot_20261123-181004.png
+2_Fwd_3582rpm,MotorPilot,Fwd3582_MotorPilot_01_3252rpm.png,181255,3582,3252,,,#U0e2a#U0e01#U0e23#U0e35#U0e19#U0e0a#U0e47#U0e2d#U0e15 2026-11-23 181255.png
+2_Fwd_3582rpm,MotorPilot,Fwd3582_MotorPilot_02_3450rpm.png,181308,3582,3450,,,#U0e2a#U0e01#U0e23#U0e35#U0e19#U0e0a#U0e47#U0e2d#U0e15 2026-11-23 181308.png
+2_Fwd_3582rpm,Scope_Waveform,Fwd3582_Waveform_01_2ms.png,181249,3582,,2ms,389.9,Screenshot_20261123-181249.png
+2_Fwd_3582rpm,Scope_Waveform,Fwd3582_Waveform_02_2ms.png,181255,3582,,2ms,392.3,Screenshot_20261123-181255.png
+2_Fwd_3582rpm,Scope_Waveform,Fwd3582_Waveform_03_2ms.png,181259,3582,,2ms,392.3,Screenshot_20261123-181259.png
+2_Fwd_3582rpm,Scope_Waveform,Fwd3582_Waveform_04_2ms.png,181309,3582,,2ms,406.3,Screenshot_20261123-181309.png
+2_Fwd_3582rpm,Scope_Waveform,Fwd3582_Waveform_05_500us.png,181318,3582,,500us,405.5,Screenshot_20261123-181318.png
+2_Fwd_3582rpm,Scope_Waveform,Fwd3582_Waveform_06_500us.png,181324,3582,,500us,410.7,Screenshot_20261123-181324.png
+2_Fwd_3582rpm,Scope_Waveform,Fwd3582_Waveform_07_500us.png,181326,3582,,500us,416.6,Screenshot_20261123-181326.png
+2_Fwd_3582rpm,Scope_Waveform,Fwd3582_Waveform_08_500us.png,181328,3582,,500us,420.0,Screenshot_20261123-181328.png
+2_Fwd_3582rpm,Scope_Waveform,Fwd3582_Waveform_09_500us.png,181329,3582,,500us,415.0,Screenshot_20261123-181329.png
+2_Fwd_3582rpm,Scope_Waveform,Fwd3582_Waveform_10_500us.png,181330,3582,,500us,411.6,Screenshot_20261123-181330.png
+2_Fwd_3582rpm,Scope_Waveform,Fwd3582_Waveform_11_500us.png,181343,3582,,500us,415.1,Screenshot_20261123-181343.png
+2_Fwd_3582rpm,Scope_Waveform,Fwd3582_Waveform_12_500us.png,181351,3582,,500us,415.1,Screenshot_20261123-181351.png
+2_Fwd_3582rpm,Scope_Waveform,Fwd3582_Waveform_13_500us.png,181403,3582,,500us,415.1,Screenshot_20261123-181403.png
+2_Fwd_3582rpm,Scope_Zoom,Fwd3582_Zoom_01_100us.png,181409,3582,,100us,,Screenshot_20261123-181409.png
+2_Fwd_3582rpm,Scope_Zoom,Fwd3582_Zoom_02_100us.png,181415,3582,,100us,,Screenshot_20261123-181415.png
+2_Fwd_3582rpm,Scope_Zoom,Fwd3582_Zoom_03_100us.png,181418,3582,,100us,,Screenshot_20261123-181418.png
+2_Fwd_3582rpm,Scope_Zoom,Fwd3582_Zoom_04_100us.png,181423,3582,,100us,,Screenshot_20261123-181423.png
+2_Fwd_3582rpm,Scope_Zoom,Fwd3582_Zoom_05_100us.png,181430,3582,,100us,,Screenshot_20261123-181430.png
+2_Fwd_3582rpm,Scope_Zoom,Fwd3582_Zoom_06_100us.png,181441,3582,,100us,,Screenshot_20261123-181441.png
+2_Fwd_3582rpm,Scope_Zoom,Fwd3582_Zoom_07_100us.png,181452,3582,,100us,,Screenshot_20261123-181452.png
+3_Fwd_6078rpm,MotorPilot,Fwd6078_MotorPilot_01_5982rpm.png,181558,6078,5982,,,#U0e2a#U0e01#U0e23#U0e35#U0e19#U0e0a#U0e47#U0e2d#U0e15 2026-11-23 181558.png
+3_Fwd_6078rpm,MotorPilot,Fwd6078_MotorPilot_02_6156rpm.png,181607,6078,6156,,,#U0e2a#U0e01#U0e23#U0e35#U0e19#U0e0a#U0e47#U0e2d#U0e15 2026-11-23 181607.png
+3_Fwd_6078rpm,MotorPilot,Fwd6078_MotorPilot_03_5754rpm.png,181611,6078,5754,,,#U0e2a#U0e01#U0e23#U0e35#U0e19#U0e0a#U0e47#U0e2d#U0e15 2026-11-23 181611.png
+3_Fwd_6078rpm,Scope_Waveform,Fwd6078_Waveform_01_1ms.png,181603,6078,,1ms,685.7,Screenshot_20261123-181603.png
+3_Fwd_6078rpm,Scope_Waveform,Fwd6078_Waveform_02_1ms.png,181615,6078,,1ms,696.0,Screenshot_20261123-181615.png
+3_Fwd_6078rpm,Scope_Waveform,Fwd6078_Waveform_03_1ms.png,181616,6078,,1ms,696.7,Screenshot_20261123-181616.png
+3_Fwd_6078rpm,Scope_Waveform,Fwd6078_Waveform_04_1ms.png,181619,6078,,1ms,698.0,Screenshot_20261123-181619.png
+3_Fwd_6078rpm,Scope_Waveform,Fwd6078_Waveform_05_1ms.png,181621,6078,,1ms,699.3,Screenshot_20261123-181621.png
+3_Fwd_6078rpm,Scope_Waveform,Fwd6078_Waveform_06_1ms.png,181626,6078,,1ms,701.3,Screenshot_20261123-181626.png
+3_Fwd_6078rpm,Scope_Waveform,Fwd6078_Waveform_07_1ms.png,181632,6078,,1ms,703.2,Screenshot_20261123-181632.png
+3_Fwd_6078rpm,Scope_Waveform,Fwd6078_Waveform_08_1ms.png,181637,6078,,1ms,703.7,Screenshot_20261123-181637.png
+3_Fwd_6078rpm,Scope_Zoom,Fwd6078_Zoom_01_200us.png,181704,6078,,200us,,Screenshot_20261123-181704.png
+3_Fwd_6078rpm,Scope_Zoom,Fwd6078_Zoom_02_200us.png,181710,6078,,200us,,Screenshot_20261123-181710.png
+3_Fwd_6078rpm,Scope_Zoom,Fwd6078_Zoom_03_200us.png,181717,6078,,200us,,Screenshot_20261123-181717.png
+3_Fwd_6078rpm,Scope_Zoom,Fwd6078_Zoom_04_200us.png,181723,6078,,200us,,Screenshot_20261123-181723.png
+3_Fwd_6078rpm,Scope_Zoom,Fwd6078_Zoom_05_200us.png,181727,6078,,200us,,Screenshot_20261123-181727.png
+3_Fwd_6078rpm,Scope_Zoom,Fwd6078_Zoom_06_200us.png,181731,6078,,200us,,Screenshot_20261123-181731.png
+3_Fwd_6078rpm,Scope_Zoom,Fwd6078_Zoom_07_100us.png,181745,6078,,100us,,Screenshot_20261123-181745.png
+3_Fwd_6078rpm,Scope_Zoom,Fwd6078_Zoom_08_100us.png,181748,6078,,100us,,Screenshot_20261123-181748.png
+3_Fwd_6078rpm,Scope_Zoom,Fwd6078_Zoom_09_100us.png,181753,6078,,100us,,Screenshot_20261123-181753.png
+3_Fwd_6078rpm,Scope_Zoom,Fwd6078_Zoom_10_100us.png,181756,6078,,100us,,Screenshot_20261123-181756.png
+3_Fwd_6078rpm,Scope_Zoom,Fwd6078_Zoom_11_100us.png,181759,6078,,100us,,Screenshot_20261123-181759.png
+3_Fwd_6078rpm,Scope_Zoom,Fwd6078_Zoom_12_200us.png,181806,6078,,200us,,Screenshot_20261123-181806.png
+3_Fwd_6078rpm,Scope_Zoom,Fwd6078_Zoom_13_200us.png,181814,6078,,200us,,Screenshot_20261123-181814.png
+3_Fwd_6078rpm,Scope_Zoom,Fwd6078_Zoom_14_200us.png,181819,6078,,200us,,Screenshot_20261123-181819.png
+3_Fwd_6078rpm,Scope_Zoom,Fwd6078_Zoom_15_200us.png,181824,6078,,200us,,Screenshot_20261123-181824.png
+3_Fwd_6078rpm,Scope_Zoom,Fwd6078_Zoom_16_200us.png,181832,6078,,200us,,Screenshot_20261123-181832.png
+4_Rev_1542rpm,MotorPilot,Rev1542_MotorPilot_01_-1458rpm.png,181927,-1542,-1458,,,#U0e2a#U0e01#U0e23#U0e35#U0e19#U0e0a#U0e47#U0e2d#U0e15 2026-11-23 181927.png
+4_Rev_1542rpm,MotorPilot,Rev1542_MotorPilot_02_-1482rpm.png,181936,-1542,-1482,,,#U0e2a#U0e01#U0e23#U0e35#U0e19#U0e0a#U0e47#U0e2d#U0e15 2026-11-23 181936.png
+4_Rev_1542rpm,MotorPilot,Rev1542_MotorPilot_03_-1506rpm.png,181942,-1542,-1506,,,#U0e2a#U0e01#U0e23#U0e35#U0e19#U0e0a#U0e47#U0e2d#U0e15 2026-11-23 181942.png
+4_Rev_1542rpm,Scope_PWM,Rev1542_PWM_01_50us.png,182110,-1542,,50us,,Screenshot_20261123-182110.png
+4_Rev_1542rpm,Scope_Waveform,Rev1542_Waveform_01_2ms.png,181926,-1542,,2ms,171.6,Screenshot_20261123-181926.png
+4_Rev_1542rpm,Scope_Waveform,Rev1542_Waveform_02_2ms.png,181930,-1542,,2ms,172.8,Screenshot_20261123-181930.png
+4_Rev_1542rpm,Scope_Waveform,Rev1542_Waveform_03_2ms.png,181937,-1542,,2ms,175.5,Screenshot_20261123-181937.png
+4_Rev_1542rpm,Scope_Waveform,Rev1542_Waveform_04_2ms.png,181942,-1542,,2ms,176.2,Screenshot_20261123-181942.png
+4_Rev_1542rpm,Scope_Waveform,Rev1542_Waveform_05_2ms.png,181946,-1542,,2ms,177.1,Screenshot_20261123-181946.png
+4_Rev_1542rpm,Scope_Waveform,Rev1542_Waveform_06_1ms.png,181959,-1542,,1ms,177.4,Screenshot_20261123-181959.png
+4_Rev_1542rpm,Scope_Waveform,Rev1542_Waveform_07_1ms.png,182003,-1542,,1ms,177.1,Screenshot_20261123-182003.png
+4_Rev_1542rpm,Scope_Waveform,Rev1542_Waveform_08_1ms.png,182007,-1542,,1ms,177.0,Screenshot_20261123-182007.png
+4_Rev_1542rpm,Scope_Waveform,Rev1542_Waveform_09_1ms.png,182013,-1542,,1ms,177.4,Screenshot_20261123-182013.png
+4_Rev_1542rpm,Scope_Waveform,Rev1542_Waveform_10_1ms.png,182018,-1542,,1ms,175.8,Screenshot_20261123-182018.png
+4_Rev_1542rpm,Scope_Waveform,Rev1542_Waveform_11_1ms.png,182025,-1542,,1ms,176.7,Screenshot_20261123-182025.png
+4_Rev_1542rpm,Scope_Waveform,Rev1542_Waveform_12_1ms.png,182029,-1542,,1ms,177.1,Screenshot_20261123-182029.png
+4_Rev_1542rpm,Scope_Waveform,Rev1542_Waveform_13_500us.png,182040,-1542,,500us,,Screenshot_20261123-182040.png
+4_Rev_1542rpm,Scope_Waveform,Rev1542_Waveform_14_500us.png,182046,-1542,,500us,,Screenshot_20261123-182046.png
+4_Rev_1542rpm,Scope_Waveform,Rev1542_Waveform_15_500us.png,182052,-1542,,500us,,Screenshot_20261123-182052.png
+4_Rev_1542rpm,Scope_Waveform,Rev1542_Waveform_16_500us.png,182056,-1542,,500us,,Screenshot_20261123-182056.png
+4_Rev_1542rpm,Scope_Waveform,Rev1542_Waveform_17_500us.png,182059,-1542,,500us,,Screenshot_20261123-182059.png
+4_Rev_1542rpm,Scope_Zoom,Rev1542_Zoom_01_100us.png,182107,-1542,,100us,,Screenshot_20261123-182107.png
+5_Rev_3582rpm,MotorPilot,Rev3582_MotorPilot_01_-3378rpm.png,182215,-3582,-3378,,,#U0e2a#U0e01#U0e23#U0e35#U0e19#U0e0a#U0e47#U0e2d#U0e15 2026-11-23 182215.png
+5_Rev_3582rpm,MotorPilot,Rev3582_MotorPilot_02_-3420rpm.png,182220,-3582,-3420,,,#U0e2a#U0e01#U0e23#U0e35#U0e19#U0e0a#U0e47#U0e2d#U0e15 2026-11-23 182220.png
+5_Rev_3582rpm,MotorPilot,Rev3582_MotorPilot_03_-3474rpm.png,182224,-3582,-3474,,,#U0e2a#U0e01#U0e23#U0e35#U0e19#U0e0a#U0e47#U0e2d#U0e15 2026-11-23 182224.png
+5_Rev_3582rpm,MotorPilot,Rev3582_MotorPilot_04_-3510rpm.png,182237,-3582,-3510,,,#U0e2a#U0e01#U0e23#U0e35#U0e19#U0e0a#U0e47#U0e2d#U0e15 2026-11-23 182237.png
+5_Rev_3582rpm,MotorPilot,Rev3582_MotorPilot_05_-3510rpm.png,182241,-3582,-3510,,,#U0e2a#U0e01#U0e23#U0e35#U0e19#U0e0a#U0e47#U0e2d#U0e15 2026-11-23 182241.png
+5_Rev_3582rpm,MotorPilot,Rev3582_MotorPilot_06_-3498rpm.png,182244,-3582,-3498,,,#U0e2a#U0e01#U0e23#U0e35#U0e19#U0e0a#U0e47#U0e2d#U0e15 2026-11-23 182244.png
+5_Rev_3582rpm,Scope_Waveform,Rev3582_Waveform_01_2ms.png,182211,-3582,,2ms,386.4,Screenshot_20261123-182211.png
+5_Rev_3582rpm,Scope_Waveform,Rev3582_Waveform_02_2ms.png,182216,-3582,,2ms,393.5,Screenshot_20261123-182216.png
+5_Rev_3582rpm,Scope_Waveform,Rev3582_Waveform_03_2ms.png,182220,-3582,,2ms,399.6,Screenshot_20261123-182220.png
+5_Rev_3582rpm,Scope_Waveform,Rev3582_Waveform_04_2ms.png,182225,-3582,,2ms,403.1,Screenshot_20261123-182225.png
+5_Rev_3582rpm,Scope_Waveform,Rev3582_Waveform_05_2ms.png,182229,-3582,,2ms,406.1,Screenshot_20261123-182229.png
+5_Rev_3582rpm,Scope_Waveform,Rev3582_Waveform_06_2ms.png,182234,-3582,,2ms,408.8,Screenshot_20261123-182234.png
+5_Rev_3582rpm,Scope_Zoom,Rev3582_Zoom_01_200us.png,182251,-3582,,200us,,Screenshot_20261123-182251.png
+5_Rev_3582rpm,Scope_Zoom,Rev3582_Zoom_02_200us.png,182256,-3582,,200us,,Screenshot_20261123-182256.png
+5_Rev_3582rpm,Scope_Zoom,Rev3582_Zoom_03_200us.png,182300,-3582,,200us,,Screenshot_20261123-182300.png
+5_Rev_3582rpm,Scope_Zoom,Rev3582_Zoom_04_200us.png,182303,-3582,,200us,,Screenshot_20261123-182303.png
+5_Rev_3582rpm,Scope_Zoom,Rev3582_Zoom_05_200us.png,182315,-3582,,200us,,Screenshot_20261123-182315.png
+5_Rev_3582rpm,Scope_Zoom,Rev3582_Zoom_06_200us.png,182320,-3582,,200us,,Screenshot_20261123-182320.png
+5_Rev_3582rpm,Scope_Zoom,Rev3582_Zoom_07_200us.png,182324,-3582,,200us,,Screenshot_20261123-182324.png
+5_Rev_3582rpm,Scope_Zoom,Rev3582_Zoom_08_200us.png,182329,-3582,,200us,,Screenshot_20261123-182329.png
+5_Rev_3582rpm,Scope_Zoom,Rev3582_Zoom_09_200us.png,182334,-3582,,200us,,Screenshot_20261123-182334.png
+5_Rev_3582rpm,Scope_Zoom,Rev3582_Zoom_10_200us.png,182340,-3582,,200us,,Screenshot_20261123-182340.png
+5_Rev_3582rpm,Scope_Zoom,Rev3582_Zoom_11_200us.png,182346,-3582,,200us,,Screenshot_20261123-182346.png
+5_Rev_3582rpm,Scope_Zoom,Rev3582_Zoom_12_200us.png,182350,-3582,,200us,,Screenshot_20261123-182350.png
+5_Rev_3582rpm,Scope_Zoom,Rev3582_Zoom_13_200us.png,182355,-3582,,200us,,Screenshot_20261123-182355.png
+5_Rev_3582rpm,Scope_Zoom,Rev3582_Zoom_14_200us.png,182403,-3582,,200us,,Screenshot_20261123-182403.png
+6_Rev_6012rpm,MotorPilot,Rev6012_MotorPilot_01_-5460rpm.png,182450,-6012,-5460,,,#U0e2a#U0e01#U0e23#U0e35#U0e19#U0e0a#U0e47#U0e2d#U0e15 2026-11-23 182450.png
+6_Rev_6012rpm,MotorPilot,Rev6012_MotorPilot_02_-5484rpm.png,182455,-6012,-5484,,,#U0e2a#U0e01#U0e23#U0e35#U0e19#U0e0a#U0e47#U0e2d#U0e15 2026-11-23 182455.png
+6_Rev_6012rpm,MotorPilot,Rev6012_MotorPilot_03_-5940rpm.png,182501,-6012,-5940,,,#U0e2a#U0e01#U0e23#U0e35#U0e19#U0e0a#U0e47#U0e2d#U0e15 2026-11-23 182501.png
+6_Rev_6012rpm,MotorPilot,Rev6012_MotorPilot_04_-5730rpm.png,182506,-6012,-5730,,,#U0e2a#U0e01#U0e23#U0e35#U0e19#U0e0a#U0e47#U0e2d#U0e15 2026-11-23 182506.png
+6_Rev_6012rpm,MotorPilot,Rev6012_MotorPilot_05_-5790rpm.png,182510,-6012,-5790,,,#U0e2a#U0e01#U0e23#U0e35#U0e19#U0e0a#U0e47#U0e2d#U0e15 2026-11-23 182510.png
+6_Rev_6012rpm,MotorPilot,Rev6012_MotorPilot_06_-5646rpm.png,182514,-6012,-5646,,,#U0e2a#U0e01#U0e23#U0e35#U0e19#U0e0a#U0e47#U0e2d#U0e15 2026-11-23 182514.png
+6_Rev_6012rpm,Scope_PWM,Rev6012_PWM_01_50us.png,182746,-6012,,50us,,Screenshot_20261123-182746.png
+6_Rev_6012rpm,Scope_Waveform,Rev6012_Waveform_01_1ms.png,182448,-6012,,1ms,646.6,Screenshot_20261123-182448.png
+6_Rev_6012rpm,Scope_Waveform,Rev6012_Waveform_02_1ms.png,182452,-6012,,1ms,657.7,Screenshot_20261123-182452.png
+6_Rev_6012rpm,Scope_Waveform,Rev6012_Waveform_03_1ms.png,182457,-6012,,1ms,667.3,Screenshot_20261123-182457.png
+6_Rev_6012rpm,Scope_Waveform,Rev6012_Waveform_04_1ms.png,182502,-6012,,1ms,673.4,Screenshot_20261123-182502.png
+6_Rev_6012rpm,Scope_Waveform,Rev6012_Waveform_05_1ms.png,182506,-6012,,1ms,678.6,Screenshot_20261123-182506.png
+6_Rev_6012rpm,Scope_Waveform,Rev6012_Waveform_06_1ms.png,182511,-6012,,1ms,683.5,Screenshot_20261123-182511.png
+6_Rev_6012rpm,Scope_Zoom,Rev6012_Zoom_01_100us.png,182524,-6012,,100us,,Screenshot_20261123-182524.png
+6_Rev_6012rpm,Scope_Zoom,Rev6012_Zoom_02_100us.png,182528,-6012,,100us,,Screenshot_20261123-182528.png
+6_Rev_6012rpm,Scope_Zoom,Rev6012_Zoom_03_100us.png,182538,-6012,,100us,,Screenshot_20261123-182538.png
+6_Rev_6012rpm,Scope_Zoom,Rev6012_Zoom_04_100us.png,182544,-6012,,100us,,Screenshot_20261123-182544.png
+6_Rev_6012rpm,Scope_Zoom,Rev6012_Zoom_05_100us.png,182553,-6012,,100us,,Screenshot_20261123-182553.png
+6_Rev_6012rpm,Scope_Zoom,Rev6012_Zoom_06_100us.png,182559,-6012,,100us,,Screenshot_20261123-182559.png
+6_Rev_6012rpm,Scope_Zoom,Rev6012_Zoom_07_100us.png,182606,-6012,,100us,,Screenshot_20261123-182606.png
+6_Rev_6012rpm,Scope_Zoom,Rev6012_Zoom_08_100us.png,182613,-6012,,100us,,Screenshot_20261123-182613.png
+6_Rev_6012rpm,Scope_Zoom,Rev6012_Zoom_09_100us.png,182617,-6012,,100us,,Screenshot_20261123-182617.png
+6_Rev_6012rpm,Scope_Zoom,Rev6012_Zoom_10_100us.png,182625,-6012,,100us,,Screenshot_20261123-182625.png
+6_Rev_6012rpm,Scope_Zoom,Rev6012_Zoom_11_100us.png,182634,-6012,,100us,,Screenshot_20261123-182634.png
+6_Rev_6012rpm,Scope_Zoom,Rev6012_Zoom_12_100us.png,182642,-6012,,100us,,Screenshot_20261123-182642.png
+6_Rev_6012rpm,Scope_Zoom,Rev6012_Zoom_13_100us.png,182650,-6012,,100us,,Screenshot_20261123-182650.png
+6_Rev_6012rpm,Scope_Zoom,Rev6012_Zoom_14_100us.png,182656,-6012,,100us,,Screenshot_20261123-182656.png
+6_Rev_6012rpm,Scope_Zoom,Rev6012_Zoom_15_100us.png,182703,-6012,,100us,,Screenshot_20261123-182703.png
+6_Rev_6012rpm,Scope_Zoom,Rev6012_Zoom_16_100us.png,182711,-6012,,100us,,Screenshot_20261123-182711.png
+6_Rev_6012rpm,Scope_Zoom,Rev6012_Zoom_17_100us.png,182717,-6012,,100us,,Screenshot_20261123-182717.png
+6_Rev_6012rpm,Scope_Zoom,Rev6012_Zoom_18_100us.png,182725,-6012,,100us,,Screenshot_20261123-182725.png
+6_Rev_6012rpm,Scope_Zoom,Rev6012_Zoom_19_100us.png,182738,-6012,,100us,,Screenshot_20261123-182738.png
+6_Rev_6012rpm,Scope_Zoom,Rev6012_Zoom_20_200us.png,182756,-6012,,200us,,Screenshot_20261123-182756.png
+6_Rev_6012rpm,Scope_Zoom,Rev6012_Zoom_21_200us.png,182758,-6012,,200us,,Screenshot_20261123-182758.png
+6_Rev_6012rpm,Scope_Zoom,Rev6012_Zoom_22_200us.png,182803,-6012,,200us,,Screenshot_20261123-182803.png
+6_Rev_6012rpm,Scope_Zoom,Rev6012_Zoom_23_200us.png,182807,-6012,,200us,,Screenshot_20261123-182807.png
+6_Rev_6012rpm,Scope_Zoom,Rev6012_Zoom_24_200us.png,182813,-6012,,200us,,Screenshot_20261123-182813.png
+6_Rev_6012rpm,Scope_Zoom,Rev6012_Zoom_25_200us.png,182821,-6012,,200us,,Screenshot_20261123-182821.png
+6_Rev_6012rpm,Scope_Zoom,Rev6012_Zoom_26_200us.png,182826,-6012,,200us,,Screenshot_20261123-182826.png
